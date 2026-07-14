@@ -1,6 +1,10 @@
 original content 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 master branch modification
 =======
 first branch modification
 >>>>>>> first
+=======
+second branch modification
+>>>>>>> second
